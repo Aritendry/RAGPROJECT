@@ -1,0 +1,20 @@
+FAQ RH — Ressources Humaines (version 1.0)
+=============================================
+
+Question : Comment poser un jour de congé ?
+Réponse : Les demandes de congé se font via l'outil gestion-du-temps 3 semaines à l'avance. Votre manager valide la demande sous 5 jours ouvrés. En cas de refus, une explication écrite doit vous être fournie dans les 48 heures suivantes.
+
+Question : Que faire en cas de télétravail le jour d'une réunion ?
+Réponse : Le télétravail est autorisé jusqu'à 3 jours par semaine sur validation du manager. Lorsqu'une réunion est planifiée, vous devez vous connecter 5 minutes avant son début. Si la réunion est en présentiel, vous devez indiquer votre présence en distanciel dans l'invitation Outlook au plus tard la veille.
+
+Question : Comment sont crédités les jours de RTT ?
+Réponse : Les jours de RTT sont crédités automatiquement chaque mois selon votre convention collective. Pour un contrat cadre au forfait jours, le compteur se remplit de 1 jour tous les deux mois. Les RTT non pris au 31 décembre sont perdus sauf accord écrit de report signé avant le 15 décembre.
+
+Question : Quelle est la période d'essai standard ?
+Réponse : La période d'essai standard est de 4 mois pour les cadres et de 2 mois pour les non-cadres, renouvelable une fois. Elle peut être rompue à tout moment par les deux parties avec un préavis de 48 heures durant le premier mois, puis de 1 mois ensuite.
+
+Question : Puis-je faire du bénévolat pendant mes heures de travail ?
+Réponse : Oui, sous certaines conditions. Vous pouvez accéder à 2 jours de bénévolat par an, rémunérés par l'entreprise, pour des associations partenaires (liste disponible dans l'espace RH). Toute demande doit être posée 2 semaines à l'avance.
+
+Question : Comment obtenir mon attestation d'emploi ?
+Réponse : L'attestation d'emploi est générée automatiquement depuis le portail RH. Elle est disponible au format PDF en moins de 24 heures. Si vous avez besoin d'une attestation avec mentions particulières, faites une demande par ticket au service RH qui traite sous 3 jours ouvrés.

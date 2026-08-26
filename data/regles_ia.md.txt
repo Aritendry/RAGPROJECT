@@ -1,0 +1,25 @@
+Note interne — Règles de bon usage de l'intelligence artificielle
+=================================================================
+
+Cadre d'utilisation
+-------------------
+Cette note précise les règles encadrant l'utilisation des outils d'intelligence artificielle générative au sein de l'entreprise. Elle s'applique à tous les collaborateurs et vise à garantir la confidentialité des données et la conformité réglementaire.
+
+Données autorisées et interdites
+--------------------------------
+Il est formellement interdit de soumettre des données personnelles, des informations sensibles, des secrets industriels ou des contrats en cours à des outils d'IA non approuvés. Seuls les outils référencés dans le catalogue interne peuvent être utilisés dans un cadre professionnel. Toute exception requiert une validation écrite du DPO.
+
+Vérification humaine obligatoire
+--------------------------------
+Les contenus générés par l'IA doivent être vérifiés et validés par un humain avant toute diffusion. L'IA ne doit pas être utilisée comme source unique de décision, en particulier pour les sujets à fort enjeu juridique, financier ou RH. Une mention transparente doit être apportée lorsque l'IA a contribué à la rédaction d'un contenu externe.
+
+Cas d'usage autorisés
+---------------------
+- Aide à la rédaction de brouillons de documents internes.
+- Synthèse de réunions et de documents non confidentiels.
+- Aide à la programmation pour du code ne contenant pas de secret.
+- Traduction de documents internes à destination exclusive de l'entreprise.
+
+Sanctions en cas de non-respect
+-------------------------------
+Tout manquement à ces règles peut entraîner des sanctions disciplinaires pouvant aller jusqu'au licenciement pour faute grave. Les incidents sont tracés par le service informatique et la direction des ressources humaines.

@@ -1,0 +1,26 @@
+Document — Règlement intérieur et sécurité des locaux
+======================================================
+
+Présentation
+------------
+Ce règlement définit les règles de comportement et de sécurité applicables dans les locaux de l'entreprise. Il complète le contrat de travail et a vocation à garantir la sécurité de tous.
+
+Accès aux locaux
+----------------
+L'accès aux locaux s'effectue via un badge nominatif. Il est strictement personnel et ne doit jamais être prêté ou confié à une tierce personne. Tout badge perdu doit être signalé immédiatement à la sécurité. Les zones sensibles (datacenter, laboratoires) nécessitent une habilitation spécifique.
+
+Horaires et présence
+--------------------
+Les horaires de travail sont définis entre 8h et 20h avec une plage de présence obligatoire de 10h à 12h et de 14h à 16h. Le badge est exigé à l'entrée et à la sortie. Toute absence doit être déclarée via le système de gestion des temps. En cas de déplacement, le collaborateur doit se signaler sur l'outil de présence.
+
+Sécurité incendie
+-----------------
+En cas d'alarme incendie, quittez immédiatement les locaux en empruntant les escaliers de secours et en vous rendant au point de rassemblement situé devant le bâtiment B. Il est interdit d'utiliser les ascenseurs lors d'une évacuation. L'exercice d'évacuation a lieu une fois par trimestre.
+
+Hygiène et environnement
+------------------------
+Les espaces de travail doivent être maintenus propres. Il est interdit de manger dans les open-spaces, des salles de pause sont aménagées à cet effet. Le tri sélectif des déchets est obligatoire. Les visiteurss doivent porter un badge "Visiteur" et être accompagnés en permanence.
+
+Utilisation des équipements
+---------------------------
+Il est interdit de débrancher ou déplacer les équipements informatiques des postes sans l'accord du service informatique. L'utilisation de périphériques de stockage personnels est soumise à autorisation. En cas de départ, le collaborateur doit restituer badge, ordinateur et tous les équipements mis à disposition.

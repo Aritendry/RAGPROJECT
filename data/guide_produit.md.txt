@@ -1,0 +1,32 @@
+Guide produit — Plateforme CloudSync 3.0
+=========================================
+
+Vue d'ensemble
+--------------
+CloudSync 3.0 est la solution de synchronisation et de partage de fichiers de l'entreprise. Elle permet de stocker, partager et collaborer sur des documents en temps réel. La version 3.0 introduit la synchronisation sélective, des espaces d'équipe et une API publique.
+
+Installation
+------------
+L'installation se fait via le packagel installer officiel disponible sur le portail interne. La configuration initiale requiert une adresse e-mail professionnelle et un mot de passe. La synchronisation initiale peut prendre plusieurs minutes selon le volume de données.
+
+Fonctionnalités clés
+--------------------
+- Synchronisation sélective : choisissez les dossiers à synchroniser localement pour économiser l'espace disque.
+- Espaces d'équipe : créez des espaces partagés avec des permissions granulaires par membre.
+- Historique des versions : conservez jusqu'à 100 versions par fichier avec restauration en un clic.
+- Recherche plein texte : indexe le contenu des documents PDF, Word et texte.
+- API publique : endpoints REST documentés pour l'intégration automatisée.
+
+Limitations techniques
+----------------------
+- La taille maximale d'un fichier unique est de 10 Go.
+- La période de conservation des fichiers supprimés est de 90 jours pour les espaces individuels et illimitée pour les espaces d'équipe.
+- La synchronisation des fichiers supérieurs à 2 Go est effectuée en mode différétiel pour limiter la bande passante.
+
+Dépannage
+---------
+Si la synchronisation échoue, vérifiez le verrou de fichier, l'espace disque disponible et la connexion réseau. Le journal d'événements est accessible via les paramètres avancés. Un redémarrage complet du client peut résoudre la plupart des blocages.
+
+Sécurité
+--------
+Les données sont chiffrées au repos (AES 256) et en transit (TLS 1.3). L'authentification à deux facteurs (2FA) est recommandée et peut être rendue obligatoire par votre administrateur. Les logs d'accès sont conservés 12 mois et consultables par les administrateurs.

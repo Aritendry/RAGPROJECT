@@ -1,0 +1,25 @@
+# Environnements virtuels
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Variables d'environnement (clés API)
+.env
+
+# Base vectorielle persistante ChromaDB
+chroma_db/
+
+# Données sources / documents
+
+# Fichiers système / éditeur
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+test_questions.py

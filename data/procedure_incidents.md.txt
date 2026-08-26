@@ -1,0 +1,35 @@
+Procédure interne — Gestion des incidents informatiques
+========================================================
+
+Objectif
+--------
+Cette procédure décrit le processus de signalement, de traitement et de clôture des incidents informatiques au sein de l'entreprise. Elle s'applique à tous les collaborateurs et définit les niveaux de priorité et les délais de prise en charge.
+
+Signalement d'un incident
+-------------------------
+Tout incident doit être signalé via le portail support-it, en précisant le niveau de criticité (P1 à P4) et l'impact métier. Un ticket est généré automatiquement et un accusé de réception est envoyé. Pour les incidents bloquants, appelez le standard support au +33 1 23 45 67 89.
+
+Niveaux de priorité
+-------------------
+- P1 (Critique) : interruption totale de service pour plusieurs utilisateurs. Prise en charge immédiate, engagement de résolution sous 2 heures.
+- P2 (Majeur) : dégradation partielle impactant un service clé. Traitement sous 4 heures ouvrées.
+- P3 (Modéré) : dysfonctionnement ponctuel sans impact majeur. Traitement sous 1 jour ouvré.
+- P4 (Mineur) : demande d'information ou amélioration. Traitement sous 3 jours ouvrés.
+
+Processus de traitement
+-----------------------
+1. Le ticket est trié et affecté à l'équipe concernée.
+2. Un technicien prend en charge et met à jour le ticket avec l'état d'avancement.
+3. L'utilisateur est tenu informé à chaque changement de statut.
+4. La résolution est validée par l'utilisateur avant la clôture.
+
+Clôture et escalade
+-------------------
+Un ticket est clôturé après validation de l'utilisateur. En cas de non-résolution dans les délais, le ticket est escaladé au niveau 2 (expert) puis au niveau 3 (fournisseur). Après clôture, une enquête de satisfaction est envoyée par e-mail.
+
+Bonnes pratiques
+----------------
+- Fournir des captures d'écran et le message d'erreur exact.
+- Indiquer le poste, le nom de la machine et la version du système.
+- Ne jamais associer plusieurs incidents distincts dans un même ticket.
+- Mettre à jour le ticket si le problème réapparaît après clôture.
