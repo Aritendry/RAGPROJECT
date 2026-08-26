@@ -1,29 +1,18 @@
-"""
-main.py
-=======
 
-Point d'entrée unique du projet RAG.
 
-Ce script propose un menu interactif pour piloter le pipeline sans difficulté :
-
-    1. Indexer les documents   -> ré-indexe data/ vers ChromaDB (si besoin).
-    2. Poser une question       -> mode dialogue : on peut poser plusieurs
-                                   questions sans recharger les modèles (rapide).
-    3. Lancer la suite de tests -> exécute test_questions.py (5 questions).
-    4. Quitter
-
-Lancement simple :
-    source /home/txndry/myvenv/bin/activate
-    python main.py
-
-Ou directement avec l'interpréteur du venv :
-    /home/txndry/myvenv/bin/python main.py
-"""
-
+import subprocess
 import sys
 from pathlib import Path
 
 from dotenv import load_dotenv
+
+from indexer import (
+    CHROMA_DIR,
+    COLLECTION_NAME,
+    DATA_DIR,
+    indexer_documents,
+    load_documents,
+)
 
 # ---------------------------------------------------------------
 # Configuration
@@ -33,6 +22,48 @@ TEST_QUESTIONS = Path(__file__).parent / "test_questions.py"
 
 # Charge les variables d'environnement (clé API + modèle) depuis le .env.
 load_dotenv()
+
+
+def base_est_indexee() -> bool:
+    """
+    Vérifie si la base ChromaDB existe et contient au moins un fragment.
+
+    :return: True si la collection existe et est non vide, sinon False.
+    """
+    if not CHROMA_DIR.exists():
+        return False
+    try:
+        import chromadb
+
+        client = chromadb.PersistentClient(path=str(CHROMA_DIR))
+        noms = {c.name for c in client.list_collections()}
+        if COLLECTION_NAME not in noms:
+            return False
+        return client.get_collection(name=COLLECTION_NAME).count() > 0
+    except Exception:
+        return False
+
+
+def indexer_automatiquement() -> None:
+    """
+    Indexe automatiquement les documents si la base est absente ou vide.
+
+    Rend le projet « clonable et utilisable » en une commande : après un
+    git clone + pip install, lancer main.py suffit.
+    """
+    if base_est_indexee():
+        print("✔ Base documentaire déjà indexée, rien à faire.")
+        return
+
+    print("\n⚠ Aucune base indexée détectée — lancement automatique de l'indexation…")
+    try:
+        documents = load_documents(DATA_DIR)
+        # Paramètres cohérents avec les valeurs par défaut d'indexer.py.
+        indexer_documents(documents, chunk_size=600, overlap=100)
+        print("✔ Indexation automatique terminée.\n")
+    except Exception as err:
+        print(f"✘ Indexation automatique impossible : {err}")
+        print("  Vérifiez que le dossier data/ contient des documents texte.")
 
 
 def afficher_banniere() -> None:
@@ -52,11 +83,8 @@ def afficher_menu() -> None:
 
 
 def lancer_indexation() -> None:
-    """Ré-indexe les documents dans ChromaDB."""
+    """Ré-indexe les documents dans ChromaDB (action manuelle du menu)."""
     print("\n--- Indexation des documents ---")
-    # On relance indexer.py en tant que sous-processus pour isoler son exécution.
-    import subprocess
-
     code = subprocess.run([sys.executable, str(INDEXER)], check=False)
     if code.returncode == 0:
         print("\n✔ Indexation terminée avec succès.")
@@ -106,7 +134,9 @@ def mode_dialogue() -> None:
             print("\nRÉPONSE :")
             print(resultat["reponse"])
             print("\nSOURCES / FRAGMENTS UTILISÉS :")
-            for i, (src, dist) in enumerate(zip(resultat["sources"], resultat["distances"])):
+            for i, (src, dist) in enumerate(
+                zip(resultat["sources"], resultat["distances"])
+            ):
                 print(f"  [{i + 1}] {src} (distance={dist:.4f})")
                 print(f"      extrait : {resultat['extraits'][i][:140]}…\n")
         except Exception as err:
@@ -117,8 +147,6 @@ def mode_dialogue() -> None:
 def lancer_tests() -> None:
     """Exécute la suite de tests automatisée."""
     print("\n--- Suite de tests ---")
-    import subprocess
-
     code = subprocess.run([sys.executable, str(TEST_QUESTIONS)], check=False)
     if code.returncode != 0:
         print("\n✘ La suite de tests s'est terminée avec des erreurs.")
@@ -127,6 +155,7 @@ def lancer_tests() -> None:
 def main() -> None:
     """Boucle principale du menu."""
     afficher_banniere()
+    indexer_automatiquement()  # ← build automatique après un clone
 
     while True:
         afficher_menu()
